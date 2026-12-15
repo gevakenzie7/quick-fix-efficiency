@@ -67,6 +67,7 @@ def main() -> int:
         f"entry is {len(line)} characters, outside the 1-{MAX_CHARS} gate"
     )
     assert "\n" not in line and "\r" not in line, "entry must be one line"
+    assert line.endswith("efficiency."), "sting word stays last"
     out = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
     parent = os.path.dirname(out)
     if parent:
